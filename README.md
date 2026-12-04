@@ -1,7 +1,7 @@
 <!-- Cyberpunk 2077 Neon Header -->
-
+<div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=3200&pause=1000&color=00F0FF&center=true&vCenter=true&multiline=false&width=680&lines=%3E+root%40night-city%3A~%24+init+--profile+enis-sunguroglu;%3E+AI+%26+Computer+Vision+%7C+Docker+%26+Kubernetes;%3E+Kotlin+Multiplatform+%26+Swift+%7C+Real-Time+Telemetry;%3E+Bridging+Tech%2C+Law+%26+Game+Mechanics" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3200&pause=1000&color=00F0FF&center=true&vCenter=true&multiline=false&width=680&lines=%3E+root%40night-city%3A~%24+init+--profile+enis-sunguroglu;%3E+AI+%26+Computer+Vision+%7C+Docker+%26+Kubernetes;%3E+Kotlin+Multiplatform+%26+Swift+%7C+Real-Time+Telemetry;%3E+Bridging+Tech%2C+Law+%26+Game+Mechanics" alt="Typing SVG" />
   </a>
   <br/>
   <a href="https://www.linkedin.com/in/enis-sunguro%C4%9Flu-450925300/"><img src="https://img.shields.io/badge/CONNECT-LINKEDIN-00F0FF?style=for-the-badge&labelColor=08040e" alt="LinkedIn" /></a>&nbsp;<a href="mailto:enissungur@gmail.com"><img src="https://img.shields.io/badge/EMAIL-08040e?style=for-the-badge&logo=gmail&logoColor=FF0055" alt="Email" /></a>&nbsp;<img src="https://komarev.com/ghpvc/?username=aladfar&label=NETRUNNER+VIEWS&color=ff0055&style=for-the-badge" alt="Profile Views" />
