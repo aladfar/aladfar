@@ -93,8 +93,16 @@ aladfar@night-city:~$ cat /etc/profile/about.json
 ### `>_ TELEMETRY // TOKYO NIGHT STATS`
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=aladfar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=ff007f&text_color=c0caf5" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aladfar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&text_color=c0caf5" alt="Top Languages" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=aladfar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=ff007f&text_color=c0caf5" alt="GitHub Stats" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aladfar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&text_color=c0caf5" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=aladfar&theme=tokyonight&hide_border=true&background=0d1117&ring=ff007f&fire=00f5d4&currStreakLabel=00f5d4&sideLabels=c0caf5&dates=7aa2f7" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=aladfar&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00f5d4&line=ff007f&point=7aa2f7&area=true" width="100%" alt="Activity Graph" />
 </div>
 
 <div align="center">
