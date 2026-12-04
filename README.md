@@ -1,6 +1,6 @@
 <!-- Cyberpunk 2077 Neon Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:08040e,35:9d00ff,70:ff0055,100:00f0ff&height=210&section=header&text=ENIS%20SUNGUROGLU&fontSize=54&fontColor=fcee0a&animation=fadeIn&fontAlignY=36&desc=SOFTWARE%20ENGINEER%20%2F%2F%20AI%20%26%20CLOUD-NATIVE%20SYSTEMS&descAlignY=58&descSize=15" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:08040e,50:9d00ff,100:ff0055&height=210&section=header&text=ENIS%20SUNGUROGLU&fontSize=54&fontColor=fcee0a&animation=fadeIn&fontAlignY=36&desc=SOFTWARE%20ENGINEER%20%7C%20AI%20%26%20CLOUD%20SYSTEMS&descAlignY=58&descSize=16" width="100%" />
 
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=3200&pause=1000&color=00F0FF&center=true&vCenter=true&multiline=false&width=680&lines=%3E+root%40night-city%3A~%24+init+--profile+enis-sunguroglu;%3E+AI+%26+Computer+Vision+%7C+Docker+%26+Kubernetes;%3E+Kotlin+Multiplatform+%26+Swift+%7C+Real-Time+Telemetry;%3E+Bridging+Tech%2C+Law+%26+Game+Mechanics" alt="Typing SVG" />
@@ -9,7 +9,7 @@
   <br/>
 
   <a href="https://www.linkedin.com/in/enis-sunguro%C4%9Flu-450925300/">
-    <img src="https://img.shields.io/badge/LINKEDIN-08040e?style=for-the-badge&logo=linkedin&logoColor=00F0FF" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/CONNECT-LINKEDIN-00F0FF?style=for-the-badge&labelColor=08040e" alt="LinkedIn" />
   </a>
   <a href="mailto:enissungur@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-08040e?style=for-the-badge&logo=gmail&logoColor=FF0055" alt="Email" />
@@ -96,12 +96,8 @@ netrunner@night-city:~$ cat /etc/profile/about.json
 ### `>_ TELEMETRY // CYBERPUNK STATS`
 
 <div align="center">
-  <img height="175" src="https://github-stats-extended.vercel.app/api?username=aladfar&show_icons=true&bg_color=08040e&border_color=ff0055&title_color=fcee0a&icon_color=00f0ff&text_color=00f0ff" alt="GitHub Stats" />
-  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aladfar&layout=compact&bg_color=08040e&border_color=ff0055&title_color=fcee0a&text_color=00f0ff" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=aladfar&hide_border=false&background=08040e&border=ff0055&stroke=ff0055&ring=fcee0a&fire=00f0ff&currStreakNum=00f0ff&sideNums=fcee0a&currStreakLabel=ff0055&sideLabels=00f0ff&dates=9d00ff" alt="GitHub Streak" />
+  <img height="185" src="https://github-stats-extended.vercel.app/api?username=aladfar&show_icons=true&bg_color=08040e&border_color=ff0055&title_color=fcee0a&icon_color=00f0ff&text_color=00f0ff" alt="GitHub Stats" />
+  <img height="185" src="https://streak-stats.demolab.com?user=aladfar&hide_border=false&background=08040e&border=ff0055&stroke=ff0055&ring=fcee0a&fire=00f0ff&currStreakNum=00f0ff&sideNums=fcee0a&currStreakLabel=ff0055&sideLabels=00f0ff&dates=9d00ff" alt="GitHub Streak" />
 </div>
 
 <div align="center">
