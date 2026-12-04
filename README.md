@@ -1,6 +1,5 @@
 <!-- Cyberpunk 2077 Neon Header -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:08040e,50:9d00ff,100:ff0055&height=210&section=header&text=ENIS%20SUNGUROGLU&fontSize=54&fontColor=fcee0a&animation=fadeIn&fontAlignY=36&desc=SOFTWARE%20ENGINEER%20%7C%20AI%20%26%20CLOUD%20SYSTEMS&descAlignY=58&descSize=16" width="100%" />
+
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=3200&pause=1000&color=00F0FF&center=true&vCenter=true&multiline=false&width=680&lines=%3E+root%40night-city%3A~%24+init+--profile+enis-sunguroglu;%3E+AI+%26+Computer+Vision+%7C+Docker+%26+Kubernetes;%3E+Kotlin+Multiplatform+%26+Swift+%7C+Real-Time+Telemetry;%3E+Bridging+Tech%2C+Law+%26+Game+Mechanics" alt="Typing SVG" />
   </a>
