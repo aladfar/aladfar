@@ -1,0 +1,2 @@
+          outputs: |
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#fcee0a&color_dots=#120a1f,#4c1d95,#9d00ff,#ff0055,#00f0ff
