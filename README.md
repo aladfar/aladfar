@@ -1,21 +1,20 @@
-<!-- Cyberpunk Neon Header -->
+<!-- Cyberpunk 2077 Neon Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:7b2cbf,100:ff007f&height=210&section=header&text=ALADFAR&fontSize=72&fontColor=00f5d4&animation=fadeIn&fontAlignY=36&desc=ENIS%20SUNGUROGLU%20%7C%20SOFTWARE%20ENGINEER&descAlignY=58&descSize=17" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:08040e,35:9d00ff,70:ff0055,100:00f0ff&height=210&section=header&text=ENIS%20SUNGUROGLU&fontSize=54&fontColor=fcee0a&animation=fadeIn&fontAlignY=36&desc=SOFTWARE%20ENGINEER%20%2F%2F%20AI%20%26%20CLOUD-NATIVE%20SYSTEMS&descAlignY=58&descSize=15" width="100%" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=00F5D4&center=true&vCenter=true&multiline=false&width=680&lines=%3E+root%40aladfar%3A~%24+init+--profile+enis-sunguroglu;%3E+AI+%26+Computer+Vision+%7C+Docker+%26+Kubernetes;%3E+Kotlin+Multiplatform+%7C+Real-Time+Telemetry;%3E+Bridging+Tech%2C+Law+%26+Game+Mechanics" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=3200&pause=1000&color=00F0FF&center=true&vCenter=true&multiline=false&width=680&lines=%3E+root%40night-city%3A~%24+init+--profile+enis-sunguroglu;%3E+AI+%26+Computer+Vision+%7C+Docker+%26+Kubernetes;%3E+Kotlin+Multiplatform+%7C+Real-Time+Telemetry;%3E+Bridging+Tech%2C+Law+%26+Game+Mechanics" alt="Typing SVG" />
   </a>
 
   <br/>
 
-  <!-- Social & Telemetry Badges -->
   <a href="https://www.linkedin.com/in/enis-sunguro%C4%9Flu-450925300/">
-    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00F5D4&labelColor=1a1b27" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-08040e?style=for-the-badge&logo=linkedin&logoColor=00F0FF" alt="LinkedIn" />
   </a>
   <a href="mailto:enissungur@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=FF007F&labelColor=1a1b27" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-08040e?style=for-the-badge&logo=gmail&logoColor=FF0055" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=aladfar&label=PROFILE+VIEWS&color=ff007f&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=aladfar&label=NETRUNNER+VIEWS&color=ff0055&labelColor=08040e&style=for-the-badge" alt="Profile Views" />
 </div>
 
 ---
@@ -23,7 +22,7 @@
 ### `>_ SYSTEM // WHOAMI`
 
 ```bash
-aladfar@night-city:~$ cat /etc/profile/about.json
+netrunner@night-city:~$ cat /etc/profile/about.json
 {
   "name": "Enis Sunguroğlu",
   "location": "Istanbul, Turkey",
@@ -35,83 +34,52 @@ aladfar@night-city:~$ cat /etc/profile/about.json
     "Cross-Platform Mobile (Kotlin Multiplatform)",
     "Real-Time Telemetry & IoT"
   ],
-  "beyond_code": ["Legal & Regulatory Tech", "Game Mechanics & UX", "Interdisciplinary Synergy"]
+  "beyond_code": ["Legal & Regulatory Tech", "Game Mechanics & UX"]
 }
 ```
 
 ---
 
-### `>_ TECH_STACK // MATRIX`
+### `>_ TECH_STACK // ARSENAL`
 
 <div align="center">
-
-**`LANGUAGES`**  
-![Python](https://img.shields.io/badge/Python-1a1b27?style=for-the-badge&logo=python&logoColor=00F5D4)
-![Kotlin](https://img.shields.io/badge/Kotlin-1a1b27?style=for-the-badge&logo=kotlin&logoColor=7B2CBF)
-![Java](https://img.shields.io/badge/Java-1a1b27?style=for-the-badge&logo=openjdk&logoColor=FF007F)
-![C](https://img.shields.io/badge/C-1a1b27?style=for-the-badge&logo=c&logoColor=00F5D4)
-![SQL](https://img.shields.io/badge/SQL-1a1b27?style=for-the-badge&logo=postgresql&logoColor=7AA2F7)
-
-**`AI & COMPUTER VISION`**  
-![PyTorch](https://img.shields.io/badge/PyTorch-1a1b27?style=for-the-badge&logo=pytorch&logoColor=FF007F)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-1a1b27?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
-![OpenCV](https://img.shields.io/badge/OpenCV-1a1b27?style=for-the-badge&logo=opencv&logoColor=00F5D4)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-1a1b27?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
-
-**`BACKEND · CLOUD · IOT`**  
-![FastAPI](https://img.shields.io/badge/FastAPI-1a1b27?style=for-the-badge&logo=fastapi&logoColor=00F5D4)
-![Flask](https://img.shields.io/badge/Flask-1a1b27?style=for-the-badge&logo=flask&logoColor=FFFFFF)
-![Docker](https://img.shields.io/badge/Docker-1a1b27?style=for-the-badge&logo=docker&logoColor=00F5D4)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-1a1b27?style=for-the-badge&logo=kubernetes&logoColor=7AA2F7)
-![Red Hat OpenShift](https://img.shields.io/badge/OpenShift-1a1b27?style=for-the-badge&logo=redhatopenshift&logoColor=FF007F)
-![VMware](https://img.shields.io/badge/VMware-1a1b27?style=for-the-badge&logo=vmware&logoColor=00F5D4)
-![MQTT](https://img.shields.io/badge/HiveMQ_MQTT-1a1b27?style=for-the-badge&logo=mqtt&logoColor=FF007F)
-![Node-RED](https://img.shields.io/badge/Node--RED-1a1b27?style=for-the-badge&logo=nodered&logoColor=FF007F)
-
-**`MOBILE · DATA · TESTING`**  
-![Compose Multiplatform](https://img.shields.io/badge/KMP_%2F_Compose-1a1b27?style=for-the-badge&logo=jetpackcompose&logoColor=00F5D4)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1a1b27?style=for-the-badge&logo=postgresql&logoColor=7AA2F7)
-![Grafana](https://img.shields.io/badge/Grafana-1a1b27?style=for-the-badge&logo=grafana&logoColor=FF9E64)
-![Selenium](https://img.shields.io/badge/Selenium-1a1b27?style=for-the-badge&logo=selenium&logoColor=00F5D4)
-![Git](https://img.shields.io/badge/Git-1a1b27?style=for-the-badge&logo=git&logoColor=FF007F)
-
+  <img src="https://skillicons.dev/icons?i=py,kotlin,java,c,postgres,pytorch,opencv,fastapi,flask,docker,kubernetes,grafana,selenium,git,linux,arduino&theme=dark&perline=8" alt="Tech Stack" />
+  <br/><br/>
+  <sub><code>HuggingFace (DETR / RT-DETR)</code> · <code>Compose Multiplatform</code> · <code>Ktor & Koin</code> · <code>Red Hat OpenShift</code> · <code>HiveMQ MQTT</code> · <code>Node-RED</code></sub>
 </div>
 
 ---
 
 ### `>_ DEPLOYED_MODULES // FEATURED PROJECTS`
 
-| Module | Architecture & Highlights | Stack |
-| :--- | :--- | :--- |
-| **Janus / Social EventHub** | Clean Architecture (`MVI/MVVM`) cross-platform mobile client + 3-layer hybrid recommendation engine (`UBCF + TF-IDF + LBS`) & NLP classifier | `Kotlin Multiplatform` `Compose` `Ktor` `Koin` `Flask` `scikit-learn` |
-| **Apple Watch Health Telemetry** | End-to-end remote health monitoring pipeline capturing live watch sensor streams to real-time dashboards | `Python` `HTTP-to-MQTT` `HiveMQ` `Node-RED` |
-| **Object Detection API** | Containerized RESTful inference service with `DETR` / `RT-DETR`, deployed on a multi-node local Kubernetes cluster | `FastAPI` `HuggingFace` `Docker` `Kubernetes` `VMware` |
-| **Smart Speedometer & Parking Assist** | Embedded real-time vehicle speed telemetry and dynamic ultrasonic proximity alert system | `C` `Arduino Uno` `HC-SR04` |
+| Status | Module | Architecture & Highlights | Stack |
+| :---: | :--- | :--- | :--- |
+| `📱 KMP` | **Janus / Social EventHub** | Clean Architecture (`MVI/MVVM`) mobile client + 3-layer hybrid recommendation engine (`UBCF + TF-IDF + LBS`) & NLP classifier | `Kotlin` `Compose` `Ktor` `Flask` `scikit-learn` |
+| `⚡ IOT` | **Apple Watch Health Telemetry** | End-to-end remote health monitoring pipeline streaming live watch sensors to real-time dashboards | `Python` `HTTP-to-MQTT` `HiveMQ` `Node-RED` |
+| `🧠 AI` | **Object Detection API** | Containerized RESTful inference service with `DETR` / `RT-DETR`, deployed on a multi-node Kubernetes cluster | `FastAPI` `HuggingFace` `Docker` `Kubernetes` |
+| `🔧 HW` | **Smart Speedometer & Parking** | Embedded real-time vehicle speed telemetry and dynamic ultrasonic proximity alert system | `C` `Arduino Uno` `HC-SR04` |
 
 ---
 
-### `>_ TELEMETRY // TOKYO NIGHT STATS`
+### `>_ TELEMETRY // REPO LANGUAGES & CYBERPUNK STATS`
 
 <div align="center">
-  <img height="175" src="https://github-stats-extended.vercel.app/api?username=aladfar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=ff007f&text_color=c0caf5" alt="GitHub Stats" />
-  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aladfar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&text_color=c0caf5" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/aladfar/aladfar/output/github-snake-dark.svg" width="100%" alt="Contribution Snake" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=aladfar&theme=tokyonight&hide_border=true&background=0d1117&ring=ff007f&fire=00f5d4&currStreakLabel=00f5d4&sideLabels=c0caf5&dates=7aa2f7" alt="GitHub Streak" />
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Profile Details" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=aladfar&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00f5d4&line=ff007f&point=7aa2f7&area=true" width="100%" alt="Activity Graph" />
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="Repos Per Language" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most Commit Language" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=aladfar&theme=tokyonight&hide_border=true&background=0d1117&ring=ff007f&fire=00f5d4&currStreakLabel=00f5d4&sideLabels=c0caf5&dates=7aa2f7" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aladfar&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00f5d4&line=ff007f&point=7aa2f7&area=true" width="100%" alt="Activity Graph" />
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=aladfar&hide_border=false&background=08040e&border=ff0055&stroke=ff0055&ring=fcee0a&fire=00f0ff&currStreakNum=00f0ff&sideNums=fcee0a&currStreakLabel=ff0055&sideLabels=00f0ff&dates=9d00ff" width="49%" alt="GitHub Streak" />
 </div>
 
 <!-- Cyberpunk Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff007f,50:7b2cbf,100:0d0221&height=110&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,35:ff0055,70:9d00ff,100:08040e&height=105&section=footer" width="100%" />
