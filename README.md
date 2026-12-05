@@ -86,11 +86,6 @@ netrunner@night-city:~$ cat /etc/profile/about.json
 ### `>_ TELEMETRY // CYBERPUNK STATS`
 
 <div align="center">
-  <img height="185" src="https://github-stats-extended.vercel.app/api?username=aladfar&show_icons=true&bg_color=08040e&border_color=ff0055&title_color=fcee0a&icon_color=00f0ff&text_color=00f0ff" alt="GitHub Stats" />
-  <img height="185" src="https://streak-stats.demolab.com?user=aladfar&hide_border=false&background=08040e&border=ff0055&stroke=ff0055&ring=fcee0a&fire=00f0ff&currStreakNum=00f0ff&sideNums=fcee0a&currStreakLabel=ff0055&sideLabels=00f0ff&dates=9d00ff" alt="GitHub Streak" />
-</div>
-
-<div align="center">
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=aladfar&bg_color=08040e&color=00f0ff&line=ff0055&point=fcee0a&area=true&area_color=9d00ff&hide_border=false" width="100%" alt="Activity Graph" />
 </div>
 
