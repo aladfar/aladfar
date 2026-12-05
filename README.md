@@ -1,7 +1,7 @@
 <!-- Cyberpunk 2077 Neon Header -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3200&pause=1000&color=00F0FF&center=true&vCenter=true&multiline=false&width=680&lines=%3E+root%40night-city%3A~%24+init+--profile+enis-sunguroglu;%3E+AI+%26+Computer+Vision+%7C+Docker+%26+Kubernetes;%3E+Kotlin+Multiplatform+%26+Swift+%7C+Real-Time+Telemetry;%3E+Bridging+Tech%2C+Law+%26+Game+Mechanics" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3200&pause=1000&color=00F0FF&center=true&vCenter=true&multiline=false&width=680&lines=%3E+root%40night-city%3A~%24+init+--profile+enis-sunguroglu;%3E+AI+%26+Computer+Vision+%7C+Docker+%26+Kubernetes;%3E+Kotlin+Multiplatform+%26+SwiftUI+%7C+Full-Stack;%3E+Bridging+Tech%2C+Law+%26+Game+Mechanics" alt="Typing SVG" />
   </a>
   <br/>
   <a href="https://www.linkedin.com/in/enis-sunguro%C4%9Flu-450925300/"><img src="https://img.shields.io/badge/CONNECT-LINKEDIN-00F0FF?style=for-the-badge&labelColor=08040e" alt="LinkedIn" /></a>&nbsp;<a href="mailto:enissungur@gmail.com"><img src="https://img.shields.io/badge/EMAIL-08040e?style=for-the-badge&logo=gmail&logoColor=FF0055" alt="Email" /></a>&nbsp;<img src="https://komarev.com/ghpvc/?username=aladfar&label=NETRUNNER+VIEWS&color=ff0055&style=for-the-badge" alt="Profile Views" />
@@ -19,9 +19,9 @@ netrunner@night-city:~$ cat /etc/profile/about.json
   "education": "B.Sc. Software Engineering @ Haliç University (2022–2026)",
   "focus": [
     "End-to-End System Architecture",
-    "AI & Computer Vision (DETR, RT-DETR, NLP)",
+    "AI, ML & Computer Vision (DETR, RT-DETR, LightGBM, NLP)",
     "Cloud-Native Deployment (Docker, Kubernetes, OpenShift)",
-    "Cross-Platform Mobile (Kotlin Multiplatform & Swift)",
+    "Cross-Platform & Native Mobile (KMP, Compose, SwiftUI)",
     "Real-Time Telemetry & IoT"
   ],
   "beyond_code": ["Legal & Regulatory Tech", "Game Mechanics & UX"]
@@ -40,14 +40,16 @@ netrunner@night-city:~$ cat /etc/profile/about.json
 ![Swift](https://img.shields.io/badge/Swift-08040e?style=for-the-badge&logo=swift&logoColor=FF0055)
 ![Java](https://img.shields.io/badge/Java-08040e?style=for-the-badge&logo=openjdk&logoColor=FCEE0A)
 ![C](https://img.shields.io/badge/C-08040e?style=for-the-badge&logo=c&logoColor=00F0FF)
+![JavaScript](https://img.shields.io/badge/JavaScript-08040e?style=for-the-badge&logo=javascript&logoColor=FCEE0A)
 ![SQL](https://img.shields.io/badge/SQL-08040e?style=for-the-badge&logo=postgresql&logoColor=9D00FF)
 ![CSS](https://img.shields.io/badge/CSS-08040e?style=for-the-badge&logo=css3&logoColor=00F0FF)
 
-**`AI & COMPUTER VISION`**  
+**`AI & MACHINE LEARNING`**  
 ![PyTorch](https://img.shields.io/badge/PyTorch-08040e?style=for-the-badge&logo=pytorch&logoColor=FF0055)
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-08040e?style=for-the-badge&logo=huggingface&logoColor=FCEE0A)
 ![OpenCV](https://img.shields.io/badge/OpenCV-08040e?style=for-the-badge&logo=opencv&logoColor=00F0FF)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-08040e?style=for-the-badge&logo=scikitlearn&logoColor=FCEE0A)
+![LightGBM](https://img.shields.io/badge/LightGBM-08040e?style=for-the-badge&logo=python&logoColor=00F0FF)
 
 **`BACKEND · CLOUD · IOT`**  
 ![FastAPI](https://img.shields.io/badge/FastAPI-08040e?style=for-the-badge&logo=fastapi&logoColor=00F0FF)
@@ -59,10 +61,13 @@ netrunner@night-city:~$ cat /etc/profile/about.json
 ![HiveMQ MQTT](https://img.shields.io/badge/HiveMQ_MQTT-08040e?style=for-the-badge&logo=mqtt&logoColor=FF0055)
 ![Node-RED](https://img.shields.io/badge/Node--RED-08040e?style=for-the-badge&logo=nodered&logoColor=FF0055)
 
-**`MOBILE · DATA · QA`**  
+**`MOBILE · DATA · OBSERVABILITY`**  
 ![Compose Multiplatform](https://img.shields.io/badge/KMP_%2F_Compose-08040e?style=for-the-badge&logo=jetpackcompose&logoColor=00F0FF)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-08040e?style=for-the-badge&logo=swift&logoColor=FF0055)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-08040e?style=for-the-badge&logo=postgresql&logoColor=9D00FF)
+![SQLite](https://img.shields.io/badge/SQLite-08040e?style=for-the-badge&logo=sqlite&logoColor=00F0FF)
 ![Grafana](https://img.shields.io/badge/Grafana-08040e?style=for-the-badge&logo=grafana&logoColor=FCEE0A)
+![Sentry](https://img.shields.io/badge/Sentry-08040e?style=for-the-badge&logo=sentry&logoColor=FF0055)
 ![Selenium](https://img.shields.io/badge/Selenium-08040e?style=for-the-badge&logo=selenium&logoColor=00F0FF)
 ![Git](https://img.shields.io/badge/Git-08040e?style=for-the-badge&logo=git&logoColor=FF0055)
 ![Linux](https://img.shields.io/badge/Linux-08040e?style=for-the-badge&logo=linux&logoColor=FCEE0A)
@@ -76,7 +81,7 @@ netrunner@night-city:~$ cat /etc/profile/about.json
 
 | Status | Module | Architecture & Highlights | Stack |
 | :---: | :--- | :--- | :--- |
-| `📱 KMP` | **Janus / Social EventHub** | Clean Architecture (`MVI/MVVM`) cross-platform mobile client (`Kotlin + Swift`) + 3-layer hybrid recommendation engine (`UBCF + TF-IDF + LBS`) & NLP classifier | `Kotlin` `Swift` `Python` `Compose` `Flask` `CSS` |
+| `📱 KMP` | **JANUS — Social EventHub** | *"Time has two faces."* Web SPA + Native **SwiftUI** + **KMP** (`MVI/MVVM`) platform featuring shared group calendars, live chat polls, `EventKit`/`CalendarContract`/`.ics` sync, `janus://` deep linking, Open Graph previews, event scrapers & **LightGBM** ML recommendations | `Kotlin` `SwiftUI` `Flask` `Ktor` `LightGBM` `SQLite` `Sentry` |
 | `⚡ IOT` | **Apple Watch Health Telemetry** | End-to-end remote health monitoring pipeline streaming live watch sensors to real-time dashboards | `Python` `HTTP-to-MQTT` `HiveMQ` `Node-RED` |
 | `🧠 AI` | **Object Detection API** | Containerized RESTful inference service with `DETR` / `RT-DETR`, deployed on a multi-node Kubernetes cluster | `FastAPI` `HuggingFace` `Docker` `Kubernetes` |
 | `🔧 HW` | **Smart Speedometer & Parking** | Embedded real-time vehicle speed telemetry and dynamic ultrasonic proximity alert system | `C` `Arduino Uno` `HC-SR04` |
