@@ -90,11 +90,21 @@ netrunner@night-city:~$ cat /etc/profile/about.json
 
 ### `>_ PURSUITS // CREATIVE ENDEAVORS`
 
-- **🎭 Sungurcasına (`@sungurcasina`)** — Faceless creative-coding & storytelling project where software engineering meets history, philosophy, music, and **60 FPS generative ASCII / dot-matrix visual art** in Python (`NumPy`, `Pillow`, `FFmpeg`).
-
-<div align="center">
-  <a href="https://github.com/aladfar/sungurcasina-ascii"><img src="https://img.shields.io/badge/GITHUB-SUNGURCASINA--ASCII-08040e?style=for-the-badge&logo=github&logoColor=00F0FF" alt="Sungurcasına ASCII GitHub" /></a>&nbsp;<a href="https://www.instagram.com/sungurcasina/"><img src="https://img.shields.io/badge/INSTAGRAM-%40SUNGURCASINA-08040e?style=for-the-badge&logo=instagram&logoColor=FF0055" alt="Instagram @sungurcasina" /></a>&nbsp;<a href="https://www.youtube.com/@sungurcasina"><img src="https://img.shields.io/badge/YOUTUBE-%40SUNGURCASINA-08040e?style=for-the-badge&logo=youtube&logoColor=FF0055" alt="YouTube @sungurcasina" /></a>&nbsp;<a href="https://www.tiktok.com/@sungurcasina"><img src="https://img.shields.io/badge/TIKTOK-%40SUNGURCASINA-08040e?style=for-the-badge&logo=tiktok&logoColor=FCEE0A" alt="TikTok @sungurcasina" /></a>
-</div>
+<table>
+  <tr>
+    <td width="160" align="center">
+      <a href="https://github.com/aladfar/sungurcasina-ascii">
+        <img src="assets/sungurcasina_avatar.png" width="140" alt="Sungurcasına (@sungurcasina) Profile Picture" />
+      </a>
+    </td>
+    <td>
+      <strong>🎭 Sungurcasına (<code>@sungurcasina</code>)</strong><br/>
+      Faceless creative-coding & storytelling project where software engineering meets history, philosophy, music, and <strong>60 FPS generative ASCII / dot-matrix visual art</strong> in Python (<code>NumPy</code>, <code>Pillow</code>, <code>FFmpeg</code>).
+      <br/><br/>
+      <a href="https://github.com/aladfar/sungurcasina-ascii"><img src="https://img.shields.io/badge/GITHUB-SUNGURCASINA--ASCII-08040e?style=for-the-badge&logo=github&logoColor=00F0FF" alt="Sungurcasına ASCII GitHub" /></a>&nbsp;<a href="https://www.instagram.com/sungurcasina/"><img src="https://img.shields.io/badge/INSTAGRAM-%40SUNGURCASINA-08040e?style=for-the-badge&logo=instagram&logoColor=FF0055" alt="Instagram @sungurcasina" /></a>&nbsp;<a href="https://www.youtube.com/@sungurcasina"><img src="https://img.shields.io/badge/YOUTUBE-%40SUNGURCASINA-08040e?style=for-the-badge&logo=youtube&logoColor=FF0055" alt="YouTube @sungurcasina" /></a>&nbsp;<a href="https://www.tiktok.com/@sungurcasina"><img src="https://img.shields.io/badge/TIKTOK-%40SUNGURCASINA-08040e?style=for-the-badge&logo=tiktok&logoColor=FCEE0A" alt="TikTok @sungurcasina" /></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
